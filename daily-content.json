@@ -1,43 +1,43 @@
 {
-  "id": "daily-20261129",
-  "date": "2026-11-29",
+  "id": "daily-20261130",
+  "date": "2026-11-30",
   "code": "NEWS",
   "section": "今日时政 · 入门",
-  "title": "News in Simple English: Taiwan's local elections could have big impact on geopolitics across the region",
-  "subtitle": "NPR World · 2026-11-29 · 原创导听与理解题",
+  "title": "News in Simple English: What you need to know about Rodrigo Duterte’s historic ICC trial",
+  "subtitle": "BBC World · 2026-11-30 · 原创导听与理解题",
   "description": "适合大二学生从 CET-4 向 CET-6 过渡的短句新闻精听，不转载原文全文。",
   "level": "CET-4 → CET-6 · 入门新闻",
-  "duration": "00:38",
+  "duration": "00:37",
   "speakerNames": [
     "Anchor",
     "Analyst"
   ],
   "source": {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-    "publishedAt": "2026-11-29",
-    "headline": "Taiwan's local elections could have big impact on geopolitics across the region"
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-11-30",
+    "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial"
   },
-  "explanationZh": "中文导读：这是一条来自 NPR World 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“Taiwan's local elections could have big impact on geopolitics across the region”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
+  "explanationZh": "中文导读：这是一条来自 BBC World 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“What you need to know about Rodrigo Duterte’s historic ICC trial”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
   "transcript": [
     {
       "speaker": 0,
       "seconds": 8,
-      "text": "Today, we look at a news story from NPR World. It was published on 2026-11-29.",
-      "translationZh": "今天的新闻来自 NPR World，发布时间是 2026-11-29。",
+      "text": "Today, we look at a news story from BBC World. It was published on 2026-11-30.",
+      "translationZh": "今天的新闻来自 BBC World，发布时间是 2026-11-30。",
       "audio": "daily-audio/0.mp3"
     },
     {
       "speaker": 1,
       "seconds": 9,
-      "text": "The main story is this: Taiwan's local elections could have big impact on geopolitics across the region.",
+      "text": "The main story is this: What you need to know about Rodrigo Duterte’s historic ICC trial.",
       "translationZh": "这条新闻正在报道一项新的国际动态。先抓住英文标题中的国家、机构和事件关键词。",
       "audio": "daily-audio/1.mp3"
     },
     {
       "speaker": 0,
       "seconds": 12,
-      "text": "The report says: \"While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.\"",
+      "text": "The report says: \"The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.\"",
       "translationZh": "英文摘要介绍了新闻的核心事实；这里只引用很短的摘要，完整背景请查看文章末尾的来源链接。",
       "audio": "daily-audio/2.mp3"
     },
@@ -61,31 +61,31 @@
       "id": "daily-topic",
       "prompt": "What is the central news development discussed in the report?",
       "options": [
-        "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-        "Taiwan's local elections could have big impact on geopolitics across the region",
-        "Tribute to farmer who 'saved rare cattle breed'"
+        "What you need to know about Rodrigo Duterte’s historic ICC trial",
+        "Spain's conservative party wins, but will need far-right to govern",
+        "Spaniards vote in contentious election that could see far-right gains"
       ],
-      "answer": 1,
-      "explanation": "节目开头明确介绍了这则新闻：Taiwan's local elections could have big impact on geopolitics across the region。",
+      "answer": 0,
+      "explanation": "节目开头明确介绍了这则新闻：What you need to know about Rodrigo Duterte’s historic ICC trial。",
       "skill": "新闻主旨"
     },
     {
       "id": "daily-source",
       "prompt": "Which organization published the report discussed in the dialogue?",
       "options": [
-        "BBC Science & Environment",
+        "BBC World",
         "NPR World",
-        "BBC World"
+        "BBC Science & Environment"
       ],
-      "answer": 1,
-      "explanation": "材料中的新闻来源标注为 NPR World，发布日期为 2026-11-29。",
+      "answer": 0,
+      "explanation": "材料中的新闻来源标注为 BBC World，发布日期为 2026-11-30。",
       "skill": "来源辨认"
     }
   ],
   "vocabulary": [
-    "vulnerability",
     "mitigate",
     "resilient",
-    "consensus"
+    "consensus",
+    "preliminary"
   ]
 }
