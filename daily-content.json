@@ -1,43 +1,43 @@
 {
-  "id": "daily-20261216",
-  "date": "2026-12-16",
+  "id": "daily-20261217",
+  "date": "2026-12-17",
   "code": "NEWS",
   "section": "今日时政 · 入门",
-  "title": "News in Simple English: Europe votes to develop independent astronaut programme",
-  "subtitle": "BBC Science & Environment · 2026-12-16 · 原创导听与理解题",
+  "title": "News in Simple English: US Supreme Court to review E Jean Carroll judgement against Trump",
+  "subtitle": "BBC World · 2026-12-17 · 原创导听与理解题",
   "description": "适合大二学生从 CET-4 向 CET-6 过渡的短句新闻精听，不转载原文全文。",
   "level": "CET-4 → CET-6 · 入门新闻",
-  "duration": "00:34",
+  "duration": "00:35",
   "speakerNames": [
     "Anchor",
     "Analyst"
   ],
   "source": {
-    "name": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2026-12-16",
-    "headline": "Europe votes to develop independent astronaut programme"
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2026-12-17",
+    "headline": "US Supreme Court to review E Jean Carroll judgement against Trump"
   },
-  "explanationZh": "中文导读：这是一条来自 BBC Science & Environment 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“Europe votes to develop independent astronaut programme”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
+  "explanationZh": "中文导读：这是一条来自 BBC World 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“US Supreme Court to review E Jean Carroll judgement against Trump”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
   "transcript": [
     {
       "speaker": 0,
       "seconds": 8,
-      "text": "Today, we look at a news story from BBC Science & Environment. It was published on 2026-12-16.",
-      "translationZh": "今天的新闻来自 BBC Science & Environment，发布时间是 2026-12-16。",
+      "text": "Today, we look at a news story from BBC World. It was published on 2026-12-17.",
+      "translationZh": "今天的新闻来自 BBC World，发布时间是 2026-12-17。",
       "audio": "daily-audio/0.mp3"
     },
     {
       "speaker": 1,
       "seconds": 9,
-      "text": "The main story is this: Europe votes to develop independent astronaut programme.",
+      "text": "The main story is this: US Supreme Court to review E Jean Carroll judgement against Trump.",
       "translationZh": "这条新闻正在报道一项新的国际动态。先抓住英文标题中的国家、机构和事件关键词。",
       "audio": "daily-audio/1.mp3"
     },
     {
       "speaker": 0,
       "seconds": 12,
-      "text": "The report says: \"European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.\"",
+      "text": "The report says: \"The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.\"",
       "translationZh": "英文摘要介绍了新闻的核心事实；这里只引用很短的摘要，完整背景请查看文章末尾的来源链接。",
       "audio": "daily-audio/2.mp3"
     },
@@ -61,31 +61,31 @@
       "id": "daily-topic",
       "prompt": "What is the central news development discussed in the report?",
       "options": [
-        "Trump-hosted G20 summit wraps up",
-        "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-        "Europe votes to develop independent astronaut programme"
+        "Galaxy discovery casts light on how stars form",
+        "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "2026 will be warmest year ever for UK, Met Office says"
       ],
-      "answer": 2,
-      "explanation": "节目开头明确介绍了这则新闻：Europe votes to develop independent astronaut programme。",
+      "answer": 1,
+      "explanation": "节目开头明确介绍了这则新闻：US Supreme Court to review E Jean Carroll judgement against Trump。",
       "skill": "新闻主旨"
     },
     {
       "id": "daily-source",
       "prompt": "Which organization published the report discussed in the dialogue?",
       "options": [
-        "NPR World",
+        "UN News",
         "BBC Science & Environment",
-        "UN News"
+        "BBC World"
       ],
-      "answer": 1,
-      "explanation": "材料中的新闻来源标注为 BBC Science & Environment，发布日期为 2026-12-16。",
+      "answer": 2,
+      "explanation": "材料中的新闻来源标注为 BBC World，发布日期为 2026-12-17。",
       "skill": "来源辨认"
     }
   ],
   "vocabulary": [
-    "coherent",
-    "constraint",
-    "anticipate",
-    "incentive"
+    "consensus",
+    "preliminary",
+    "adequate",
+    "coherent"
   ]
 }
