@@ -1,6 +1,6 @@
 {
-  "id": "daily-20261228",
-  "date": "2026-12-28",
+  "id": "daily-20261229",
+  "date": "2026-12-29",
   "code": "NEWS",
   "section": "今日时政 · 入门",
   "title": "News in Simple English: Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -14,7 +14,7 @@
   ],
   "source": {
     "name": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
     "publishedAt": "2026-12-28",
     "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS"
   },
@@ -61,11 +61,11 @@
       "id": "daily-topic",
       "prompt": "What is the central news development discussed in the report?",
       "options": [
-        "Serbia votes in presidential election in the wake of deadly factory blasts",
         "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-        "El Niño-linked heatwave in Bolivia kills 13, president says"
+        "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+        "12 reasons to be optimistic about global health in 2027"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "节目开头明确介绍了这则新闻：Astronauts complete six-hour spacewalk to fix faulty pump on ISS。",
       "skill": "新闻主旨"
     },
@@ -73,19 +73,19 @@
       "id": "daily-source",
       "prompt": "Which organization published the report discussed in the dialogue?",
       "options": [
-        "BBC World",
         "NPR World",
-        "BBC Science & Environment"
+        "BBC Science & Environment",
+        "UN News"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "材料中的新闻来源标注为 BBC Science & Environment，发布日期为 2026-12-28。",
       "skill": "来源辨认"
     }
   ],
   "vocabulary": [
-    "incentive",
     "vulnerability",
     "mitigate",
-    "resilient"
+    "resilient",
+    "consensus"
   ]
 }
