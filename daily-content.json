@@ -1,43 +1,43 @@
 {
-  "id": "daily-20270101",
-  "date": "2027-01-01",
+  "id": "daily-20270102",
+  "date": "2027-01-02",
   "code": "NEWS",
   "section": "今日时政 · 入门",
-  "title": "News in Simple English: BBC Inside Science",
-  "subtitle": "BBC Science & Environment · 2027-01-01 · 原创导听与理解题",
+  "title": "News in Simple English: Kashmir's locals become lifeline for tourists stranded in snowfall",
+  "subtitle": "BBC Science & Environment · 2027-01-02 · 原创导听与理解题",
   "description": "适合大二学生从 CET-4 向 CET-6 过渡的短句新闻精听，不转载原文全文。",
   "level": "CET-4 → CET-6 · 入门新闻",
-  "duration": "00:28",
+  "duration": "00:34",
   "speakerNames": [
     "Anchor",
     "Analyst"
   ],
   "source": {
     "name": "BBC Science & Environment",
-    "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
-    "publishedAt": "2027-01-01",
-    "headline": "BBC Inside Science"
+    "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+    "publishedAt": "2027-01-02",
+    "headline": "Kashmir's locals become lifeline for tourists stranded in snowfall"
   },
-  "explanationZh": "中文导读：这是一条来自 BBC Science & Environment 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“BBC Inside Science”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
+  "explanationZh": "中文导读：这是一条来自 BBC Science & Environment 的近期新闻，适合大二英语学习者入门练习。新闻标题提到“Kashmir's locals become lifeline for tourists stranded in snowfall”。这一节先用较短的英文说明发生了什么，再补充中文解释。建议先不看中文听一遍，抓住人物、地点、事件和影响；第二遍再对照原文和中文理解细节。",
   "transcript": [
     {
       "speaker": 0,
       "seconds": 8,
-      "text": "Today, we look at a news story from BBC Science & Environment. It was published on 2027-01-01.",
-      "translationZh": "今天的新闻来自 BBC Science & Environment，发布时间是 2027-01-01。",
+      "text": "Today, we look at a news story from BBC Science & Environment. It was published on 2027-01-02.",
+      "translationZh": "今天的新闻来自 BBC Science & Environment，发布时间是 2027-01-02。",
       "audio": "daily-audio/0.mp3"
     },
     {
       "speaker": 1,
       "seconds": 9,
-      "text": "The main story is this: BBC Inside Science.",
+      "text": "The main story is this: Kashmir's locals become lifeline for tourists stranded in snowfall.",
       "translationZh": "这条新闻正在报道一项新的国际动态。先抓住英文标题中的国家、机构和事件关键词。",
       "audio": "daily-audio/1.mp3"
     },
     {
       "speaker": 0,
       "seconds": 12,
-      "text": "The report says: \"What does 2027 have in store for science?.\"",
+      "text": "The report says: \"Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.\"",
       "translationZh": "英文摘要介绍了新闻的核心事实；这里只引用很短的摘要，完整背景请查看文章末尾的来源链接。",
       "audio": "daily-audio/2.mp3"
     },
@@ -61,31 +61,31 @@
       "id": "daily-topic",
       "prompt": "What is the central news development discussed in the report?",
       "options": [
-        "Trump says US working to get stranded Americans out of Cuba",
-        "BBC Inside Science",
-        "How heatwaves are causing mass fish deaths"
+        "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+        "Kashmir's locals become lifeline for tourists stranded in snowfall",
+        "Storm Eric brings snow and ice for parts of the UK"
       ],
       "answer": 1,
-      "explanation": "节目开头明确介绍了这则新闻：BBC Inside Science。",
+      "explanation": "节目开头明确介绍了这则新闻：Kashmir's locals become lifeline for tourists stranded in snowfall。",
       "skill": "新闻主旨"
     },
     {
       "id": "daily-source",
       "prompt": "Which organization published the report discussed in the dialogue?",
       "options": [
-        "BBC Science & Environment",
-        "BBC World",
-        "The Guardian World"
+        "NPR World",
+        "The Guardian Environment",
+        "BBC Science & Environment"
       ],
-      "answer": 0,
-      "explanation": "材料中的新闻来源标注为 BBC Science & Environment，发布日期为 2027-01-01。",
+      "answer": 2,
+      "explanation": "材料中的新闻来源标注为 BBC Science & Environment，发布日期为 2027-01-02。",
       "skill": "来源辨认"
     }
   ],
   "vocabulary": [
-    "mitigate",
-    "resilient",
-    "consensus",
-    "preliminary"
+    "constraint",
+    "anticipate",
+    "incentive",
+    "vulnerability"
   ]
 }
